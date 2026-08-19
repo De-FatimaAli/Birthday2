@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎀</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background floating hearts -->
+  <div id="hearts-container"></div>
+
+  <!-- ============================= -->
+  <!-- SCREEN 1: LOADING              -->
+  <!-- ============================= -->
+  <section class="screen active" id="loadingScreen">
+    <div class="loading-content">
+      <h2>Preparing Something Special...</h2>
+      <div class="loader">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SCREEN 2: SORRY + WISHES       -->
+  <!-- ============================= -->
+  <section class="screen" id="sorryScreen">
+    <div class="card">
+      <span class="badge">To My Best Friend</span>
+
+      <h1>I'm Sorry🎀</h1>
+
+    <p>
+      First of all soory for this late surprise. Actually at that time i dont have knowledge to make this and also so busy because of some issues. I was really soory for not comming on your birthday.🥺🌸 I know you miss me alot and feel my absence. Believe me I really want to come
+      but some circumstances will not make me able to come. I also have regret of this. I request you don't judge my love with this thing. My heartiest love and Good wishes are always with you.😭❤️‍🔥
+    </p>
+
+    <p>
+      
+    </p>
+
+      <h3>My Heatiest Wishes For You 🎂</h3>
+
+      <ul class="wish-list">
+        <li>🌸 May this new year bring you endless happiness</li>
+        <li>✨ May every goal you're chasing finally catch up to you</li>
+        <li>💛 May you always be surrounded by people who love you as much as I do</li>
+        <li>🎉 May you laugh more, worry less, and shine brighter than ever</li>
+      </ul>
+
+      <button class="nextBtn" id="sorryNext">Read My Letter →</button>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SCREEN 3: BIG LETTER CARD      -->
+  <!-- ============================= -->
+  <section class="screen" id="letterScreen">
+    <div class="letter-container">
+      <div class="letter-paper">
+        <div class="letter-header">💌 A Letter For You</div>
+
+        <div class="letter-content">
+          <p id="typingText"></p>
+        </div>
+
+        <div class="letter-sign">Always your friend ❤️</div>
+      </div>
+
+      <button class="nextBtn" id="letterNext" style="display:none;">Continue →</button>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SCREEN 4: PHOTOS                -->
+  <!-- ============================= -->
+  <section class="screen" id="photosScreen">
+    <div class="photos-wrapper">
+      <h1>Some Of Our Favorite Memories 📸</h1>
+
+      <div class="photo-grid" id="photoGrid">
+        <img class="memory-photo" src="images/photo1.jpeg" alt="Memory 1" />
+        <img class="memory-photo" src="images/photo2.jpeg" alt="Memory 2" />
+        <img class="memory-photo" src="images/photo3.jpeg" alt="Memory 3" />
+      </div>
+
+      <!-- Fullscreen photo popup -->
+      <div id="photoPopup">
+        <img id="popupImage" src="" alt="Photo" />
+      </div>
+
+      <button class="nextBtn" id="photosNext">Continue →</button>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SCREEN 5: GIFT                 -->
+  <!-- ============================= -->
+  <section class="screen" id="giftScreen">
+    <div class="gift-container">
+      <h1>Open Your Gift 🎁</h1>
+      <p>Even from far away, this is for you.</p>
+
+      <div class="gift-box" id="giftBox">
+        <div class="gift-lid">
+          <div class="gift-bow bow-left"></div>
+          <div class="gift-bow bow-right"></div>
+          <div class="ribbon horizontal"></div>
+        </div>
+        <div class="gift-body">
+          <div class="ribbon vertical"></div>
+        </div>
+      </div>
+
+      <div id="giftMessage">
+        <h3>🎊 Surprise! 🎊</h3>
+        <p>
+          TO HAVE ME IN YOUR LIFE IS THE BEST GIFT EVER YOU HAVE. HEHEHEHE
+          Take MY heariest love and good wishes for you. No
+          matter where I am, I'm always celebrating you. 💕
+        </p>
+        <button class="nextBtn" id="giftNext">Continue →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= -->
+  <!-- SCREEN 6: THANK YOU / FINAL     -->
+  <!-- ============================= -->
+  <section class="screen" id="finalScreen">
+    <div class="card final-card">
+      <h1>Thank You For Existing In My Life ❤️</h1>
+
+      <p>
+        Thank you for understanding, for being the kind of friend who
+        makes distance feel small. I'm endlessly grateful to have you
+        in my life, and I promise the next celebration, I'll be right
+        there next to you.
+      </p>
+
+      <p>Happy Birthday again. I love you so much. 🎂💗</p>
+
+      <button class="nextBtn" id="restartBtn">Watch Again ↻</button>
+    </div>
+  </section>
+
+  <script src="App.js"></script>
+  <script src="letter.js"></script>
+  <script src="Photos.js"></script>
+  <script src="Gift.js"></script>
+</body>
+</html>
